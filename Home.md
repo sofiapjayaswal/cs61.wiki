@@ -14,3 +14,11 @@ Dataset chosen: [Link to dataset](https://www.kaggle.com/datasets/shibumohapatra
 
 4. What is the average population density (households per person) of blocks in California? Do more wealthy neighborhoods have a lower population density?
 
+**Milestone 2**
+
+ERD screenshot:
+<img width="955" alt="Screenshot 2023-08-06 at 10 05 44 PM" src="https://github.com/sofiapjayaswal/cs61/assets/98844602/a7d703e8-dd5d-47d7-bd65-a005c8d1fb0c">
+
+Link to .mwb file: See Repo
+
+
