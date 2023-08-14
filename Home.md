@@ -23,4 +23,10 @@ Dataset chosen: [Link to dataset](https://www.kaggle.com/datasets/shibumohapatra
 
 **[Link to Database Build Plan](https://docs.google.com/document/d/1KPR8x_DBeQ9ceZjI3WD39Y_bEyNVy_VtZFfkqS-1o1I/edit?usp=sharing)**
 
+# Milestone 3
 
+## Task 1: Create schema of the database (DDL)
+
+## Task 2: Import data into database
+
+## Task 3: Execute SQL Queries
