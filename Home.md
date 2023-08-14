@@ -29,6 +29,7 @@ Dataset chosen: [Link to dataset](https://www.kaggle.com/datasets/shibumohapatra
 [Link to script](https://github.com/sofiapjayaswal/cs61/blob/main/milestone3_create_schema.sql)
 
 Screenshots:
+
 <img width="216" alt="Screenshot 2023-08-13 at 10 34 27 PM" src="https://github.com/sofiapjayaswal/cs61/assets/98844602/0d004564-024a-4019-91af-60e2deff7955">
 
 <img width="876" alt="Screenshot 2023-08-13 at 10 38 32 PM" src="https://github.com/sofiapjayaswal/cs61/assets/98844602/c61273fa-091f-40a3-ac42-c66d60a37148">
@@ -43,9 +44,11 @@ Our first step in importing data was decomposing our data into the individual ta
 **Question:** What is the average population density (households per person) of blocks in California? Do more wealthy neighborhoods have a lower population density?
 
 **Query:**
+
 <img width="842" alt="Screenshot 2023-08-13 at 10 56 07 PM" src="https://github.com/sofiapjayaswal/cs61/assets/98844602/0dbcf9df-5007-40d8-86e3-56c26756f5ff">
 
 **Results:**
+
 <img width="471" alt="Screenshot 2023-08-13 at 10 56 30 PM" src="https://github.com/sofiapjayaswal/cs61/assets/98844602/355d8986-1178-43d5-9542-f51584a34f70">
 
 These results do not indicate a clear correlation between population density (determined by households divided by population) and wealth in California blocks. As the median income decreases, no clear trend can be observed in population density increasing. That said, one can see at times that slightly higher population densities can be found with blocks with a lower median income.
