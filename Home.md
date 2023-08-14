@@ -37,6 +37,8 @@ Screenshots:
 ## Task 2: Import data into database
 [Link to script](https://github.com/sofiapjayaswal/cs61/blob/main/add_data_to_tables.sql)
 
+Our first step in constructing our database was downloading the csv from the Kaggle, the online database site we used. Next, we cleaned up the dataset in excel. We filled in missing values (which were present in the total_bedrooms column) by taking the mean of the rest of the column. From there, we uploaded the entire csv to mySQL using the command `LOAD DATA LOCAL INFILE + the path to the csv`. We had initially attempted to decompose the data into individual csv files prior to uploading them to mySQL, however we encountered errors regarding key creation and data population. From there, we used queries with INSERT statements to insert data from the main table to smaller subtables. After all the data was distributed properly into the proper tables holding the correct attributes, we dropped the main table which had been holding the entire dataset. We added auto incremented attribute called `block_id` which functions as the primary key in every table.   
+
 Our first step in importing data was decomposing our data into the individual tables that we listed in our ERD (also seen above) and creating a separate Excel sheet for each. Next, we cleaned up the data by replacing missing values in the total_bedrooms with the mean of the values in the column because that is how the provider of the data on Kaggle recommends to do. Then using load data in file and setting configurations correct to allow access to local files, we imported the individual csv files into each table that we had created in the previous task.
 
 ## Task 3: Execute SQL Queries
