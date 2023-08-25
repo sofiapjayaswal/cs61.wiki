@@ -55,3 +55,18 @@ We had initially attempted to decompose the data into individual csv files prior
 <img width="311" alt="Screenshot 2023-08-14 at 9 41 31 PM" src="https://github.com/sofiapjayaswal/cs61/assets/98844602/38bc106b-6408-4d17-96cc-f4f8ba226fed">
 
 These results do not indicate a clear correlation between population density (determined by households divided by population) and wealth in California blocks. As the population density increases, no clear trend can be observed in terms of the median income decreasing. That said, one can see at times that there is some correlation as seen in the first entry that the block with the smallest population density has a high median income.
+
+
+# **Milestone 4**
+
+Analysis of Dataset
+
+Process:
+
+To analyze our database, we knew we wanted to create graphs and correlation charts to visualize relationships. Specifically, we decided to examine housing prices, house age, and ocean proximity. The first query we chose to plot was from `Milestone 1`:
+
+> In comparing the age of houses and total rooms, what relationship can we draw between the decade houses are built versus the size of the building?
+
+To do this, we chose to use a Google Colab notebook with Python code structure. Typically, we intended to use VS Code for this section, however were faced with difficulty when trying to grab the data from the GitHub page. The code for this query is linked here. **ADD LINK**. Following various tutorials, we decided to utilize several libraries to construct our graphs. The first was `os`, which allowed us to access the dataset via the GitHub page. At first, we attempted to grab the data from the path on our computers, however ran into loading issues due to the size of our data. Next, we used the `pandas` library to read the data from the csv. Next, we had to figure out how to get the decade from the `housing_median_age` column. This column holds how many years ago the houses on the block were built, on average. Thus, we deducted that if the house was 40 years old we could take the (housing_median_age // 10) * 10 to group these houses together by decade. For each group (decade), the code then calculates the average number of `total rooms` and the average number of `total bedrooms`. In our dataset, `total_rooms` refers to the total number of rooms (excluding bedrooms) in all houses in the blocks, and 
+`total_bedrooms` refers to the total number of bedrooms in all houses in the block. This was a challenging point in the code as we were initially unsure how to take the average of just a specific decade rather than all of the data. Next, we mapped the decade to the age. For instance, if a house was 40 years old, it was mapped to be in the 1980s. Next, we moved on to the actual plotting and visualization. For this, we imported the pyplot module from the matplotlib library (following documentation found [here](https://matplotlib.org/stable/tutorials/introductory/pyplot.html)) to create the graphs. We plotted the rooms on the block on the y-axis and the decade on the x-axis. 
+
