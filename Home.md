@@ -88,5 +88,12 @@ We followed the same process described in the first graph to access the dataset.
 
 We were relatively surprised by the results of the graph. Our initial thought would be that the `near ocean` section would be th most expensive, however the `island` section was. This makes sense, however, when you factor in islands such as Catalina Island which is notorious for its expensive real estate. The `inland` section was the least expensive, which followed our predictions. 
 
+### Process (Map Visualization):
+
+During our research of various libraries to improve our visualizations, we found one called folium. [Folium](https://python-visualization.github.io/folium/modules.html) allows users to make interactive maps from their datasets. There were several other map visualization tools we attempted to use but Folium proved to be the most intuitive and have the most documentation. We access our data in the same way we did in the previous graph creation. We first used the `folium.Map()` function to create the map. This function took the approximate center of California (as coordinates), and the zoom setting which fit the state onto the screen. An issue we ran into was the size of our data. We were getting overflow errors when we tried to use the entire dataset, so we modulated down to 9,000 entries. This still provides an interesting and robust visualization of the data. We next looked specifically at the `median_housing_price` column, and set the color of the points depending on how expensive the houses were. We next used the `folium.CircleMarker()` function to plot the points. 
+
+### Map Analysis
+
+The map provided an interesting complement to our graphical results from Graph #2. Many of the more inland housing blocks are colored purple (<100,000 in median value), which supported our graphical results. Homes in Newport Beach and Beverly Hills predominantly fall within the higher-priced brackets, reflecting the premium real estate trends associated with these locations. 
 
 
