@@ -61,7 +61,7 @@ These results do not indicate a clear correlation between population density (de
 
 ## Analysis of Dataset
 
-### Process:
+### Process (Graph #1):
 
 To analyze our database, we knew we wanted to create graphs and correlation charts to visualize relationships. Specifically, we decided to examine housing prices, house age, and ocean proximity. The first query we chose to plot was from `Milestone 1`:
 
@@ -75,4 +75,18 @@ To do this, we chose to use a Google Colab notebook with Python code structure. 
 There is a clear relationship present from the graph: as time progresses, more rooms arise on the block. Both total rooms and total bedrooms show this relationship (visible by the upward motion of the lines). This correlation makes sense when you look at the population of California from 1970-current (see graph below from this [source](https://www.macrotrends.net/states/california/population)). It makes sense that as the population increases, more housing needs to be provided to accommodate the influx of people. As more housing is generated, more rooms are constructed. 
 
 <img width="976" alt="Screenshot 2023-08-25 at 10 57 15 AM" src="https://github.com/sofiapjayaswal/cs61/assets/113393291/5fd476e6-8245-4ce2-b898-cde5a0a4715f">
+
+### Process (Graph #2):
+
+Next, we decided to look at how ocean proximity affects housing prices. This graph was inspired from one of our queries from `Milestone 1`: 
+
+> Does ocean proximity or total rooms/bedrooms play a more significant role in the house value? Or are ocean proximity and total rooms/bedrooms directly related (are bigger houses located closer by the ocean)?
+
+We followed the same process described in the first graph to access the dataset. We then took the median of each option in the `median_housing_value` column (<1hr ocean, inland, island, near bay, near ocean). We then plotted the median house value on the y-axis and the ocean proximity on the x-axis. We chose to utilize a bar chart for easy visualization. 
+
+### Graph Analysis
+
+We were relatively surprised by the results of the graph. Our initial thought would be that the `near ocean` section would be th most expensive, however the `island` section was. This makes sense, however, when you factor in islands such as Catalina Island which is notorious for its expensive real estate. The `inland` section was the least expensive, which followed our predictions. 
+
+
 
